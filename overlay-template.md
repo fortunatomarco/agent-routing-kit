@@ -1,6 +1,6 @@
 # Project overlay template
 
-Read when: a project starts, adopts the kit, or needs its overlay values. Copy this file to `.agent-routing/overlay.md` in the project. Without that file, apply no language or STE rule; routing still applies with its defaults. Ask the user for the language and STE level before you create it.
+Read when: a project starts, adopts the kit, or needs its overlay values. Copy this file to `.agent-routing/overlay.md` in the project. Without an overlay, apply the eleven base rules and the five kit writing rules, follow the language of the user's message, and apply no STE rule (1 to 18). Routing still applies with its defaults. Ask the user for the language and STE level before you create it.
 Reader: whoever adopts the kit in a project.
 
 The overlay holds project choices and facts. It does not copy kit rules. `Kit checked at:` records the last kit commit the project checked. It does not pin the project to that commit. The shared kit path makes new kit commits available to every adopting project.
@@ -16,9 +16,9 @@ Optional communication parameters:
 
 | Parameter | Used in | Default |
 | --- | --- | --- |
-| `overlay.glossary` | `communication.md`, level 100 | none: name the project glossary file |
-| `overlay.ste-dictionary` | `communication.md`, level 100 | none: path of a local copy of ASD-STE100 Issue 9, kept out of version control |
-| `overlay.ste-exceptions` | `communication.md`, level 100 | none: extra text categories outside STE, each with a reason |
+| `overlay.glossary` | `ste-100.md` | none: name the project glossary file |
+| `overlay.ste-dictionary` | `ste-100.md` | none: path of a local copy of ASD-STE100 Issue 9, kept out of version control |
+| `overlay.ste-exceptions` | `ste-100.md` | none: extra text categories outside STE, each with a reason |
 
 ## Routing parameters (optional)
 
@@ -60,6 +60,6 @@ The project is adopted when `.agent-routing/overlay.md` has its Communication se
 
 1. Install the global pointer from `GLOBAL-DELIVERY.md`, once per machine.
 2. When the user starts a project or asks to adopt the kit, ask which language and STE level to use. Then copy this file to `.agent-routing/overlay.md`, set both values, and record the kit commit in `Kit checked at:`.
-3. Without `.agent-routing/overlay.md`, apply no language or STE rule. Routing does not need the overlay: a coordinator reads `policy.md` and routes, with defaults when the overlay or its `Routing` section is absent (`policy.md`, "Role").
+3. Without an overlay, apply the eleven base rules and the five kit writing rules, follow the language of the user's message, and apply no STE rule (1 to 18). Routing does not need the overlay: a coordinator reads `policy.md` and routes, with defaults when the overlay or its `Routing` section is absent (`policy.md`, "Role").
 4. For a project with a coordinator guard, add `.agent-routing/guard.json` (`guard/README.md`, "Project config").
-5. Start a new session in the project. Before its first reply, use a file read or file search tool to check whether `.agent-routing/overlay.md` exists, including for a short question. If it exists, read the overlay and `communication.md` before replying; read `policy.md` before routing work.
+5. Start a new session in the project. Before its first reply, use a file read or file search tool to check whether `.agent-routing/overlay.md` exists, including for a short question. Read `communication.md` before replying, and read the overlay if it exists; read `policy.md` before routing work.

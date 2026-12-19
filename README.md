@@ -20,7 +20,8 @@ Read a file when its trigger fires. Line 3 of each rule file ("Read when:") name
 | `computer-use-prompts.md` | rules for a Codex Computer Use prompt |
 | `decision-boards.md` | T3 Code: the two-step decision board (build worker, wait worker), the two briefs, failure cases, what is tested; run by `tools/lavish_board.py` |
 | `rationale.md`, `rationale-evidence.md` | why each route is what it is; cache and price evidence |
-| `communication.md` | language and STE levels, selectors, missing information, the five level-80 rules, ASD-STE100 rules 1 to 18, scope and limits |
+| `communication.md` | eleven base rules for every reply, language and STE levels, selectors, the five level-80 rules, scope and limits |
+| `ste-100.md` | ASD-STE100 rules 1 to 18, level-100 limits and glossary rules |
 | `GLOSSARY.md` | plain meaning of the kit terms, with a pointer to the rule that holds the criteria |
 | `overlay-template.md` | required Communication settings, optional routing parameters, the kit commit checked by a project |
 | `guard/` | the coordinator guard plugin: hooks, `guard/launch_args.py`, `guard/README.md` (install, test, risks) |

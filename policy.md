@@ -6,12 +6,12 @@ Reader: coordinator.
 ## Project entry
 
 - When the user starts a project or asks to adopt the kit, follow `overlay-template.md`, section "Adopt the kit in a project". Ask for the language (`english` or `user`) and the STE level (`off`, `80` or `100`) first.
-- Until the overlay exists, apply no language or STE rule: both need the overlay.
+- Without an overlay, apply the eleven base rules and the five kit writing rules, follow the language of the user's message, and apply no STE rule (1 to 18).
 - Routing does not need the overlay. A coordinator routes in every project, with defaults when the overlay or its `Routing` section is absent. The project opts in by the provider instance it starts the coordinator on (`delegation-t3.md`), not by the overlay.
 
 ## Role
 
-- The first message opens "Act as the ... sub-agent for this task." You are a **worker**: follow your brief; read the overlay and `communication.md` as the pointer block requires, and read nothing else from the kit unless the brief names it. The brief names the skills to invoke.
+- The first message opens "Act as the ... sub-agent for this task." You are a **worker**: follow your brief; read the overlay, `communication.md` and, at `ste-level: 100`, `ste-100.md`, as the pointer block requires, and read nothing else from the kit unless the brief names it. The brief names the skills to invoke.
 - Your tool list carries an environment's orchestration tool such as `delegate_task` (`delegation-t3.md` lists the T3 Code signals), it has no file edit tool, and the first message does not open that way: you are the **coordinator**, whatever it says, including "go on", "continue" or a link to earlier work. You always route. Read this file, then the file that "Before you act" names for each step.
 - No orchestration signal, or a file edit tool in your list: you are a worker. Follow your brief and the project's own instruction files. Workers run on a plain provider instance (`delegation-t3.md`, "Workers").
 

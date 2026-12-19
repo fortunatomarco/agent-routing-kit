@@ -27,7 +27,7 @@ Result: the 60-minute figure is right for the Claude Code main conversation on a
 
 ## Prices
 
-USD prices per 1M tokens, re-verified 2026-10-18 on official pages only. OpenAI rows use Standard processing for prompts up to 272K input tokens. Claude rows use standard global pricing. Source IDs below resolve to URLs and fetch dates.
+USD prices per 1M tokens. OpenAI rows use Standard processing for prompts up to 272K input tokens. Claude rows use standard global pricing. The source list gives each official URL and its fetch date.
 
 | Model | Input | Cache read | Cache write | Output |
 | --- | --- | --- | --- | --- |
@@ -41,14 +41,17 @@ USD prices per 1M tokens, re-verified 2026-10-18 on official pages only. OpenAI 
 | gpt-6-sol [E] | $2.00 | $0.20 | $2.50 | $10.00 |
 | gpt-6-astra [G] | $10 | $1 | $12.50 | $50 |
 | gpt-6.1-sol [D] | $2.00 | $0.10 | $2.50 | $10.00 |
+| gpt-6.2-sol [N] | $2.00 | $0.10 | $2.50 (30 min), $5.00 (12 hours) | $10.00 |
 | gpt-5.6-sol [C, H] | $4 | $0.40 | $5 | $20 |
 | gpt-5.6-terra [I] | $2 | $0.20 | $2.50 (derived from published 1.25x write multiplier) | $12 |
 | gpt-5.6-luna [J] | $0.20 | $0.02 | $0.25 (derived from published 1.25x write multiplier) | $1.20 |
 
 - Codex on a ChatGPT plan runs on a plan allowance, not per token. Read the OpenAI rows as a relative comparison only.
 - API modifiers: GPT-6.1 Sol, GPT-6 Sol, GPT-6 Luna and GPT-6 Astra charge 2x input and cache rates and 1.5x output for the full request above 272K input tokens [D-G]. The GPT-5.6 model pages state 2x input and 1.5x output above 272K [H-J]. Fast is 2x Standard for the GPT-6 models [D-G] and GPT-5.6 Sol [M]. An explicit Fast API multiplier for GPT-5.6 Terra or Luna is not published on https://developers.openai.com/api/docs/guides/fast-mode or their model pages checked. Batch and Flex are 50% lower than Standard for the GPT-6 models [D-G]. GPT-6.1 Sol Ultrafast is 6x Standard [D]. Regional processing adds a 10% premium where eligible [C, D-F]. GPT-6.1 Sol has a 1,050,000-token context window and 128,000 max output tokens [D].
-- Codex Fast uses 2.5x included subscription usage and 2x purchased credits or Enterprise pay-as-you-go usage, where supported [K, L]. This applies to supported GPT-6 models, including GPT-6.1 Sol and GPT-6 Sol; speed labels in the model catalog do not establish a billing multiplier. The Speed page also covers GPT-5.6 but does not individually enumerate Terra and Luna Fast availability. Ultrafast for GPT-6 Astra and GPT-6.1 Sol uses 8x included usage and 6x purchased credits [K, L].
+- Codex Fast uses 2.5x included subscription usage and 2x purchased credits or Enterprise pay-as-you-go usage for GPT-6.1 Sol and the original GPT-6 models where supported [K, L]. The Speed page also covers GPT-5.6 but does not individually enumerate Terra and Luna Fast availability. Ultrafast for GPT-6 Astra and GPT-6.1 Sol uses 8x included usage and 6x purchased credits [K, L].
+- GPT-6.2 Sol Fast doubles the Standard API rate [N]. It uses twice as much of the included Codex allowance, purchased credits or Enterprise pay-as-you-go usage [O].
 - Codex Standard credits per 1M tokens (input, cached input, output), fetched 2026-10-18 [K]: GPT-6 Astra 250, 25, 1,250; GPT-6.1 Sol 50, 2.5, 250; GPT-6 Sol 50, 5, 250; GPT-6 Luna 2.5, 0.25, 12.5; GPT-5.6 Sol 100, 10, 500; GPT-5.6 Terra 50, 5, 300; GPT-5.6 Luna 5, 0.5, 30. Codex credit billing has no separate cache-write charge. API-key use follows API pricing. Credit rates do not establish included subscription usage or task cost.
+- GPT-6.2 Sol Standard costs 50 credits for input, 2.5 for cached input and 250 for output per million tokens [O].
 - Plan allowance, estimated local messages per five-hour period, fetched 2026-10-18 [K]: Plus and Standard Business each list GPT-6 Astra 5-45, GPT-6.1 Sol 15-160, GPT-6 Sol 15-150, and GPT-6 Luna 350-3,000. These are estimates, not fixed message limits; local messages and cloud chats share usage, cloud tasks can consume more, and weekly limits may apply. Pro plans currently have no five-hour limit. Enterprise/Edu with flexible pricing have no fixed rate limits; without flexible pricing they use Plus per-seat limits for most features. Model-specific GPT-5.6 Sol, Terra and Luna allowance estimates, and numeric Free/Go estimates, are not published on https://learn.chatgpt.com/docs/pricing checked.
 - The Haiku 5.5 announcement's Pricing table confirms both prompt-length price bands [B]. Its Further updates section announces the Sonnet cache-read reduction.
 - Quota readings do not choose routes.
@@ -74,3 +77,6 @@ USD prices per 1M tokens, re-verified 2026-10-18 on official pages only. OpenAI 
 - [K] https://learn.chatgpt.com/docs/pricing - fetched 2026-10-18, Usage limits; Token rates.
 - [L] https://learn.chatgpt.com/docs/agent-configuration/speed - fetched 2026-10-18 through the official Speed link, Fast mode; Ultrafast mode.
 - [M] https://developers.openai.com/api/docs/guides/fast-mode - fetched 2026-10-18, How is Fast mode billed?
+- [N] https://developers.openai.com/api/docs/models/gpt-6.2-sol - fetched 2026-12-01, Pricing.
+- [O] https://learn.chatgpt.com/docs/pricing - fetched 2026-12-01, Token rates and Speed multipliers.
+- [P] https://learn.chatgpt.com/docs/models - fetched 2026-12-01, Choose a model and Pick a reasoning effort.

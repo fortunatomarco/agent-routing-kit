@@ -27,7 +27,7 @@ Read when: you need to know what was verified for the rules in `communication.md
 
 ## Second pass: Wikipedia check (2026-10-12)
 
-Source: https://en.wikipedia.org/wiki/Simplified_Technical_English, a secondary source, key [F] in `communication.md`. Method: the full page text was fetched as wikitext (`action=raw`, 22,150 bytes) with `curl`, saved in a new folder outside the kit, and read in full. Each quote below is verbatim from that text. The wording of the table rules in `communication.md` was compared with the quote.
+Source: https://en.wikipedia.org/wiki/Simplified_Technical_English, a secondary source, key [F] below. Method: the full page text was fetched as wikitext (`action=raw`, 22,150 bytes) with `curl`, saved in a new folder outside the kit, and read in full. Each quote below is verbatim from that text. The wording of the table rules in `communication.md` was compared with the quote.
 
 Caveats on the page:
 
@@ -63,3 +63,44 @@ Result: 10 of 10 rules found on the page. The page does not state which rule num
 ## Count in `communication.md` (after the second pass)
 
 18 rules in the table: 8 `sourced` (rules 1 to 8, each on an ASD page), 10 `sourced (secondary)` (rules 9 to 18, each found on the page above; rules 9 to 12 also on the vendor blog), 0 `unverified`. The first-pass count was 8 and 10. The limits section keeps these `unverified` items: the dictionary content, the 35 writing rules the kit does not carry (53 in the standard, 18 in the kit), whether the kit may redistribute the standard. "Other languages" is closed by an earlier decision to use English only: the kit rule is English only.
+
+## Source key and status of the 18 rules
+
+Source key:
+
+- [A] https://asd-ste100.org/STE_faq.html (ASD's own FAQ, read 2026-10-12)
+- [B] https://asd-ste100.org/about_STE.html (ASD's own page, read 2026-10-12)
+- [C] https://clickhelp.com/clickhelp-technical-writing-blog/what-is-simplified-technical-english/ (a tool vendor's summary, a secondary source, read 2026-10-12)
+- [D] https://www.asd-ste100.org/assets/files/WhitePaper-ASD-STE100_and_AI.pdf (ASD's own white paper, June 2026)
+- [E] https://asd-ste100.org/STE_downloads.html (ASD's own downloads page)
+- [F] the encyclopedia page "Simplified Technical English", a secondary source, read 2026-10-12 as page text (URL and verbatim quotes: `examples/ste-source-check.md`)
+
+Status `sourced` means an ASD page [A], [B], [D] or [E] states the rule. Status `sourced (secondary)` means only a secondary page ([C] or [F]) states it, and ASD's own text for it was not checked. Status `unverified` means no page read states the rule. Count today: 8 sourced, 10 sourced (secondary), 0 unverified.
+
+| # | Source | Status |
+| --- | --- | --- |
+| 1 | [B] | sourced |
+| 2 | [A] | sourced |
+| 3 | [A] | sourced |
+| 4 | [A] | sourced |
+| 5 | [A] | sourced |
+| 6 | [A] | sourced |
+| 7 | [A] | sourced |
+| 8 | [A] | sourced |
+| 9 | [C], [F] | sourced (secondary) |
+| 10 | [C], [F] | sourced (secondary) |
+| 11 | [C], [F] | sourced (secondary) |
+| 12 | [C], [F] | sourced (secondary) |
+| 13 | [F] | sourced (secondary) |
+| 14 | [F] | sourced (secondary) |
+| 15 | [F] | sourced (secondary) |
+| 16 | [F] | sourced (secondary) |
+| 17 | [F] | sourced (secondary) |
+| 18 | [F] | sourced (secondary) |
+
+Rules 9 to 18 rest on secondary pages. ASD's own wording for them is not checked; the quotes are in `examples/ste-source-check.md`. Rule 11 follows the wording of [F].
+
+- The standard has 53 writing rules and a dictionary of about 900 approved words [B], [F]. The kit carries 18 rules. It does not carry the other 35, and their content is unverified here.
+- The approved dictionary (about 900 approved words and about 1200 not-approved words [B]) is part of ASD-STE100 Issue 9. ASD gives a free copy on request, as a PDF [A], [E]. This kit does not carry it, and [F] shows only four sample entries, not the list. The dictionary check is therefore not verified. An agent does not rebuild the list from memory.
+- ASD states that AI cannot replace human oversight, and that plausible text must not be confused with verified compliance [D], [E]. ASD does not endorse or certify checking tools, and tools are optional [A].
+- ASD says STE is meant for technical documentation and not for general-purpose writing such as correspondence, and that STE is not for spoken communication. It also says that anyone can use its principles in general documents [A]. Applying STE to user-facing text at level `100` is a project choice, made on top of the standard's stated purpose.

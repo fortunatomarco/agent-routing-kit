@@ -16,7 +16,7 @@ Delegate every worker through `delegate_task` with a complete target; the built-
 | Route | `providerInstanceId` | `model` | options |
 | --- | --- | --- | --- |
 | Opus planner | `claudeAgent` | `claude-opus-5-5` | `effort: xhigh` |
-| Sol closed work | `codex` | `gpt-6.1-sol` | `reasoningEffort: medium`; `serviceTier: default` (Standard service tier) |
+| Sol closed work | `codex` | `gpt-6.2-sol` | `reasoningEffort: medium`; `serviceTier: default` (Standard service tier) |
 | Sonnet implementation | `claudeAgent` | `claude-sonnet-5-5` | `effort: high` |
 | Haiku verifier | `claudeAgent` | `claude-haiku-5-5` | `effort: xhigh` |
 | Luna mechanical work | `codex` | `gpt-6-luna` | `reasoningEffort: max`; `serviceTier: default` (Standard service tier) |

@@ -12,6 +12,7 @@ from pathlib import Path
 import re
 import subprocess
 import tempfile
+import unittest
 
 KIT = Path(__file__).resolve().parents[1]
 PLUGIN = KIT / 'guard'
@@ -150,4 +151,11 @@ for case in CASES:
     print(f'{"PASS" if ok else "FAIL"} | {label} | python3 -I {script_path} < {payload_path} | exit {actual} (expected {expected}) | {message}')
 TEMP_DIR.cleanup()
 print(f'{len(CASES) - failed}/{len(CASES)} passed')
-raise SystemExit(bool(failed))
+
+class GuardTests(unittest.TestCase):
+    def test_guard_cases(self):
+        self.assertEqual(failed, 0, f'{failed}/{len(CASES)} guard cases failed')
+
+
+if __name__ == "__main__":
+    raise SystemExit(bool(failed))
